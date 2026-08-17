@@ -1,0 +1,42 @@
+{
+  "name": "sceneos",
+  "version": "1.0.0",
+  "description": "SceneOS — 3D Web, WebGPU, and React Three Fiber Skills Suite",
+  "type": "module",
+  "bin": {
+    "sceneos": "./bin/cli.js"
+  },
+  "scripts": {
+    "sceneos": "node bin/cli.js",
+    "install:all": "node bin/cli.js install all",
+    "install:cursor": "node bin/cli.js install cursor",
+    "install:claude": "node bin/cli.js install claude",
+    "install:antigravity": "node bin/cli.js install antigravity",
+    "install:gemini": "node bin/cli.js install gemini",
+    "install:codex": "node bin/cli.js install codex",
+    "install:windsurf": "node bin/cli.js install windsurf",
+    "install:workspace": "node bin/cli.js install workspace",
+    "list-skills": "node bin/cli.js list",
+    "audit": "node bin/cli.js audit"
+  },
+  "keywords": [
+    "sceneos",
+    "threejs",
+    "react-three-fiber",
+    "r3f",
+    "drei",
+    "rapier",
+    "webgpu",
+    "tsl",
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "cursor",
+    "codex",
+    "windsurf",
+    "ai-agent",
+    "skills"
+  ],
+  "author": "SceneOS",
+  "license": "Apache-2.0"
+}
