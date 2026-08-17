@@ -4,13 +4,13 @@
 
 # SceneOS
 
-The 3D web graphics engine for AI coding assistants.
+The 3D web design engine for your AI harness.
 
-Built directly from official documentation and modern standards, SceneOS provides your AI assistant with the rules, 42 reference guides, and code blueprints needed to build high-performance 3D web applications with Three.js, WebGPU, and React Three Fiber.
+Synthesized directly from official documentation and modern standards, SceneOS gives your AI coding assistant the intuition it lacks out of the box steering it away from stale Stack Overflow snippets and toward idiomatic, high performance 3D code that just works.
 
 ---
 
-## Why SceneOS
+## Why SceneOS?
 
 When generating 3D code, AI models frequently make common mistakes:
 
